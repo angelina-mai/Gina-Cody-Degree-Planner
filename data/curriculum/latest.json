@@ -1,0 +1,25 @@
+{
+  "programId": "computer-science-general",
+  "degree": "BCompSc",
+  "lastSyncAt": "2026-11-28T19:40:56.987Z",
+  "sources": {
+    "requirements": {
+      "url": "https://www.concordia.ca/academics/undergraduate/calendar/current/section-71-gina-cody-school-of-engineering-and-computer-science/section-71-70-department-of-computer-science-and-software-engineering/section-71-70-2-degree-requirements-bcompsc-.html",
+      "hash": "6e441bf85c979a118a8dbb740909bb022fca995f684dfde294ceae7c4e950cac",
+      "previousHash": "6e441bf85c979a118a8dbb740909bb022fca995f684dfde294ceae7c4e950cac",
+      "changed": false,
+      "lastCheckedAt": "2026-11-28T19:40:57.208Z",
+      "snapshotPath": "snapshots/requirements/6e441bf85c979a118a8dbb740909bb022fca995f684dfde294ceae7c4e950cac.json",
+      "reviewStatus": "pending-review"
+    },
+    "generalElectives": {
+      "url": "https://www.concordia.ca/offices/registrar/compsci-general-electives.html",
+      "hash": "6b82a189dd1a7d456933644d892a092e9232912263e0c131a5b451bb41b9bfdc",
+      "previousHash": "6b82a189dd1a7d456933644d892a092e9232912263e0c131a5b451bb41b9bfdc",
+      "changed": false,
+      "lastCheckedAt": "2026-11-28T19:40:57.542Z",
+      "snapshotPath": "snapshots/generalElectives/6b82a189dd1a7d456933644d892a092e9232912263e0c131a5b451bb41b9bfdc.json",
+      "reviewStatus": "pending-review"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Basic page configuration -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title and main stylesheet -->
+    <title>Login | Gina Cody Degree Planner</title>
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!-- Handles login form submission and authentication -->
+    <script src="/js/auth.js" defer></script>
+</head>
+<body>
+    <!-- Main login page container -->
+    <main class="auth-page">
+        <section class="auth-card">
+
+            <!-- Website logo linking back to the homepage -->
+            <a href="/" class="auth-logo">
+                <img src="/images/logo-icon.png" alt="" />
+                Gina Cody Degree Planner
+            </a>
+
+        <!-- Login page heading -->
+        <h1>Welcome back</h1>
+        <p>Log in to access your academic plans.</p>
+
+        <!-- Login form processed by auth.js -->
+        <form id="loginForm">
+
+        <!-- Email address input -->
+        <label for="email">Email</label>
+        <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+        />
+
+        <!-- Password input -->
+        <label for="password">Password</label>
+        <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+            required
+        />
+
+        <!-- Submit login credentials -->
+        <button type="submit">Log In</button>
+
+        <!-- Displays authentication errors or status messages -->
+        <p id="authMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Link for users who need to create an account -->
+        <p class="auth-footer">
+        Don't have an account?
+        <a href="/register">Create an account</a>
+        </p>
+    </section>
+    </main>
+</body>
+</html>

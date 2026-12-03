@@ -1,0 +1,160 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Basic page configuration -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title and stylesheet -->
+    <title>Register | Gina Cody Degree Planner</title>
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!-- Handles registration form submission -->
+    <script src="/js/auth.js" defer></script>
+</head>
+
+<body>
+    <!-- Registration page container -->
+    <main class="auth-page">
+        <section class="auth-card">
+
+            <!-- Website logo -->
+            <a href="/" class="auth-logo">
+                <img src="/images/logo-icon.png" alt="" />
+                Gina Cody Degree Planner
+            </a>
+
+            <h1>Create an account</h1>
+            <p>Start planning your degree with confidence.</p>
+
+            <!-- Registration form -->
+            <form id="registerForm">
+
+                <!-- Student's name -->
+                <label for="name">Full Name</label>
+                <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    autocomplete="name"
+                    required
+                />
+
+                <!-- Student's email -->
+                <label for="email">Email</label>
+                <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    autocomplete="email"
+                    required
+                />
+
+                <!-- Account password -->
+                <label for="password">Password</label>
+                <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    minlength="12"
+                    autocomplete="new-password"
+                    required
+                />
+
+                <p class="auth-hint">
+                    Use at least 12 characters.
+                </p>
+
+                <!-- Academic information -->
+                <h2>Academic Information</h2>
+
+                <p>
+                    Tell us about your studies so we can
+                    personalize your degree planning.
+                </p>
+
+                <!-- Degree program -->
+                <label for="programId">Degree Program</label>
+                <select
+                    id="programId"
+                    name="programId"
+                    required
+                >
+                    <option value="computer-science-general">
+                        Computer Science - BCompSc (General)
+                    </option>
+                </select>
+
+                <!-- Current academic year -->
+                <label for="yearOfStudy">Current Year of Study</label>
+                <select
+                    id="yearOfStudy"
+                    name="yearOfStudy"
+                    required
+                >
+                    <option value="">Select your year</option>
+                    <option value="1">Year 1</option>
+                    <option value="2">Year 2</option>
+                    <option value="3">Year 3</option>
+                    <option value="4">Year 4</option>
+                    <option value="5">Year 5 or above</option>
+                </select>
+
+                <!-- Year student entered the program -->
+                <label for="admissionYear">Admission Year</label>
+                <input
+                    id="admissionYear"
+                    name="admissionYear"
+                    type="number"
+                    min="2000"
+                    max="2027"
+                    placeholder="e.g. 2026"
+                    required
+                />
+
+                <!-- Admission pathway -->
+                <label for="admissionPathway">Admission Pathway</label>
+                <select
+                    id="admissionPathway"
+                    name="admissionPathway"
+                    required
+                >
+                    <option value="">Select your pathway</option>
+                    <option value="regular">Regular Entry</option>
+                    <option value="ecp">
+                        Extended Credit Program (ECP)
+                    </option>
+                    <option value="mep">
+                        Mature Entry Program (MEP)
+                    </option>
+                    <option value="transfer">
+                        Transfer Student
+                    </option>
+                    <option value="unsure">
+                        I'm not sure
+                    </option>
+                </select>
+
+                <!-- Submit registration -->
+                <button type="submit">Create Account</button>
+
+                <!-- Registration error or success messages -->
+                <p
+                    id="authMessage"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+            <!-- Link to the login page -->
+            <p class="auth-footer">
+                Already have an account?
+                <a href="/login">Log in</a>
+            </p>
+
+        </section>
+    </main>
+</body>
+</html>

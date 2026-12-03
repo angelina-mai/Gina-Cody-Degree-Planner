@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Basic page configuration -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title and main stylesheet -->
+    <title>Dashboard | Gina Cody Degree Planner</title>
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <!-- Loads the user's information and handles logout -->
+    <script src="/js/dashboard.js" defer></script>
+  </head>
+  <body>
+    <!-- Main dashboard container -->
+    <main class="container dashboard-page">
+      <!-- Dashboard navigation and logout button -->
+      <div class="dashboard-top">
+        <!-- Link back to the homepage -->
+        <a href="/">← Home</a>
+
+        <!-- Ends the user's login session -->
+        <button id="logoutBtn" type="button">Log out</button>
+      </div>
+
+      <!-- Personalized welcome message updated by dashboard.js -->
+      <h1 id="welcomeHeading">My Dashboard</h1>
+      <p>Manage your academic planning in one place.</p>
+
+      <!-- Quick links to the main planning features -->
+      <div class="dashboard-actions">
+        <!-- Opens the Course Explorer -->
+        <a href="/courses">Explore Courses</a>
+
+        <!-- Opens the Schedule Builder -->
+        <a href="/schedule">Open Schedule Builder</a>
+      </div>
+
+      <!-- Completed-course tracker -->
+      <section class="dashboard-placeholder">
+        <h2>My Completed Courses</h2>
+
+        <p>
+          Select courses you have already completed. This information will help
+          personalize your degree progress.
+        </p>
+
+        <!-- Search the imported course catalogue -->
+        <label for="completedCourseSearch"> Search completed courses </label>
+
+        <input
+          id="completedCourseSearch"
+          type="search"
+          placeholder="e.g. COMP 248"
+          autocomplete="off"
+        />
+
+        <!-- Available courses -->
+        <label for="completedCourseSelect"> Select a course </label>
+
+        <select id="completedCourseSelect">
+          <option value="">Loading courses...</option>
+        </select>
+
+        <!-- Add the selected course -->
+        <button id="addCompletedCourseBtn" type="button" disabled>
+          Add Completed Course
+        </button>
+
+        <!-- Displays saved completed courses -->
+        <div id="completedCourseList"></div>
+
+        <!-- Save or error messages -->
+        <p id="completedCourseMessage" role="status" aria-live="polite"></p>
+      </section>
+
+      <!-- Saved degree plan -->
+      <section class="dashboard-placeholder">
+        <div class="saved-plan-heading">
+          <div>
+            <h2>My Saved Degree Plan</h2>
+            <p>
+              Your Semester Planner automatically saves your courses to your
+              account.
+            </p>
+          </div>
+
+          <a href="/schedule" class="saved-plan-edit"> Open Planner </a>
+        </div>
+
+        <p id="savedPlanStatus" role="status" aria-live="polite">
+          Loading your saved degree plan...
+        </p>
+
+        <div id="savedPlanSummary"></div>
+        <div id="savedPlanTerms"></div>
+      </section>
+    </main>
+  </body>
+</html>

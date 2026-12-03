@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Schedule Builder | Gina Cody Degree Planner</title>
+
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <script src="/js/schedule.js" defer></script>
+    <script src="/js/navbar.js" defer></script>
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="logo" aria-label="Degree Planner home">
+          <span class="logo-mark">
+            <img
+              src="/images/logo-icon.png"
+              alt="Gina Cody Degree Planner logo"
+            />
+          </span>
+
+          <span>
+            Gina Cody
+            <span style="color: var(--burgundy)"> Degree Planner </span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Main navigation">
+          <a href="/">Home</a>
+          <a href="/courses">Courses</a>
+          <a href="/schedule" aria-current="page"> Schedule Builder </a>
+          <a href="/login" class="login-btn" id="accountLink"> Log in </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container schedule-page">
+      <!-- PAGE HEADING -->
+      <section class="schedule-heading">
+        <p class="schedule-eyebrow">PLAN YOUR DEGREE</p>
+
+        <h1>Build Your Schedule</h1>
+
+        <p>
+          Choose courses, organize your semesters, and track your progress
+          toward your degree.
+        </p>
+      </section>
+
+      <!-- SUMMARY CARDS -->
+      <section class="schedule-stats" aria-label="Plan summary">
+        <div class="schedule-stat">
+          <span>Selected courses</span>
+          <strong id="courseCount">0</strong>
+        </div>
+
+        <div class="schedule-stat">
+          <span>Planned credits</span>
+
+          <strong id="totalCredits">0</strong>
+
+          <span
+            id="remainingCredits"
+            class="remaining-credits"
+            title="Preliminary estimate, not a verified degree audit."
+          >
+            Est. credits left after plan: --
+          </span>
+        </div>
+
+        <div class="schedule-stat requirement-check-card">
+          <span>Requirement Check</span>
+
+          <strong id="requirementStatus" aria-live="polite">
+            Checking...
+          </strong>
+
+          <small id="requirementSummary">
+            Reviewing your planned courses.
+          </small>
+
+          <div id="requirementDetails" class="requirement-details"></div>
+        </div>
+      </section>
+
+      <!-- MAIN TWO-COLUMN LAYOUT -->
+      <div class="schedule-layout">
+        <!-- ===========================
+           LEFT COLUMN
+           =========================== -->
+        <div class="schedule-left-column">
+          <!-- STICKY ADD COURSES PANEL -->
+          <section class="schedule-panel schedule-add-panel">
+            <h2>Add Courses</h2>
+
+            <p class="schedule-help">
+              Search Concordia's imported course catalogue and add courses to
+              your plan.
+            </p>
+
+            <label for="courseSearch"> Search courses </label>
+
+            <input
+              type="search"
+              id="courseSearch"
+              placeholder="e.g. COMP 248 or Programming"
+              autocomplete="off"
+            />
+
+            <label for="courseSelect"> Select a course </label>
+
+            <select id="courseSelect">
+                <option value="">Loading courses...</option>
+            </select>
+
+            <button
+                type="button"
+                id="addCourseBtn"
+                class="schedule-add-btn"
+                disabled
+            >
+              + Add to my plan
+            </button>
+
+            <p
+              id="scheduleMessage"
+              class="schedule-message"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </section>
+
+          <!-- MY COURSES: BELOW ADD COURSES -->
+          <section class="schedule-panel schedule-courses-panel">
+            <h2>My Courses</h2>
+
+            <p class="schedule-help">
+              Courses currently included in your plan.
+            </p>
+
+            <div id="selectedCourses" class="selected-course-list">
+              <p class="schedule-empty">No courses selected yet.</p>
+            </div>
+          </section>
+        </div>
+
+        <!-- ===========================
+           RIGHT COLUMN
+           =========================== -->
+        <div class="schedule-right-column">
+          <!-- SEMESTER PLANNER -->
+          <section class="semester-planner" id="semesterPlanner">
+            <div class="semester-planner-heading">
+              <div>
+                <h2>Semester Planner</h2>
+                <p>Organize your courses across academic years.</p>
+              </div>
+
+              <div class="semester-year-controls">
+                <button
+                  type="button"
+                  id="semPrevYear"
+                  aria-label="Previous academic year"
+                >
+                  ←
+                </button>
+
+                <strong id="semYearLabel"> 2026–2027 </strong>
+
+                <button
+                  type="button"
+                  id="semNextYear"
+                  aria-label="Next academic year"
+                >
+                  →
+                </button>
+              </div>
+            </div>
+
+            <div class="semester-add-panel">
+              <h3>Add a course</h3>
+
+              <div class="semester-add-controls">
+                <select id="semCourseSelect" aria-label="Choose course">
+                  <option value="">Loading courses...</option>
+                </select>
+
+                <select
+                  id="semTermSelect"
+                  aria-label="Choose semester"
+                ></select>
+
+                <button type="button" id="semAddButton">Add Course</button>
+              </div>
+
+              <p id="semFeedback" aria-live="polite"></p>
+            </div>
+
+            <div id="semPlannerGrid" class="semester-grid"></div>
+
+            <div id="semUnassignedPanel" class="semester-unassigned" hidden>
+                <h3>Unassigned Courses</h3>
+
+                <p>Choose a semester for your previously saved courses.</p>
+
+            <div id="semUnassignedList"></div>
+            </div>
+            </section>
+
+            <!-- WEEKLY TIMETABLE -->
+            <section class="schedule-panel weekly-timetable-panel">
+                <div class="timetable-title">
+                <h2>Weekly Timetable</h2>
+
+                <p class="schedule-help">
+                    Your course timetable will appear here.
+                </p>
+                </div>
+
+            <div class="timetable-scroll">
+                <div class="timetable-grid" aria-label="Weekly timetable">
+                <div class="timetable-day">Monday</div>
+                <div class="timetable-day">Tuesday</div>
+                <div class="timetable-day">Wednesday</div>
+                <div class="timetable-day">Thursday</div>
+                <div class="timetable-day">Friday</div>
+
+                <div class="timetable-column"></div>
+                <div class="timetable-column"></div>
+                <div class="timetable-column"></div>
+                <div class="timetable-column"></div>
+                <div class="timetable-column"></div>
+                </div>
+            </div>
+
+            <div class="timetable-notice">
+                <strong>Class times not available yet</strong>
+
+                <p>
+                Courses you add are saved to your plan. Actual lecture,
+                tutorial, and lab times will be displayed when verified section
+                data becomes available.
+                </p>
+                </div>
+            </section>
+            </div>
+        </div>
+        </main>
+    </body>
+</html>

@@ -1,0 +1,300 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Basic page configuration -->
+  <meta charset="utf-8">
+
+  <meta name="viewport"
+        content="width=device-width,initial-scale=1">
+
+  <!-- Description displayed by search engines -->
+  <meta name="description"
+        content="Plan smarter with an educational demo schedule builder and course explorer.">
+
+  <!-- Website title and main stylesheet -->
+  <title>Gina Cody Degree Planner | Plan with confidence</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<!-- Accessibility link to skip navigation -->
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- Main website navigation -->
+<header class="site-header">
+  <div class="container header-inner">
+
+    <!-- Website logo linking to the homepage -->
+    <a href="/" class="logo" aria-label="Degree Planner home">
+  <span class="logo-mark">
+    <img src="/images/logo-icon.png" alt="Gina Cody Degree Planner logo">
+  </span>
+
+  <span>
+    Gina Cody
+    <span style="color:#912338">
+      Degree Planner
+    </span>
+  </span>
+</a>
+
+    <!-- Links to the website's main pages -->
+    <nav class="nav" aria-label="Main navigation">
+
+      <!-- Highlight Home as the current page -->
+      <a href="/" aria-current="page">Home</a>
+
+      <!-- Open the Course Explorer -->
+      <a href="/courses">Courses</a>
+
+      <!-- Open the Schedule Builder -->
+      <a href="/schedule">Schedule Builder</a>
+
+      <!-- Updated to the user's name when logged in -->
+      <a href="/login" id="accountLink">Log in</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Main homepage content -->
+<main id="main">
+
+  <!-- Hero section: main introduction and call-to-action buttons -->
+  <section class="hero">
+  <div class="container hero-grid">
+
+    <!-- LEFT SIDE: Headline and buttons -->
+    <div>
+      <p class="eyebrow">
+        The smarter way to plan your degree
+      </p>
+
+      <!-- Main website headline -->
+      <h1>
+        Every course counts.<br>
+        <span>Make sure yours does.</span>
+      </h1>
+
+      <!-- Short explanation of the Degree Planner -->
+      <p class="lead">
+        Build your schedule with confidence.
+        Gina Cody Degree Planner checks your selected
+        courses against your program requirements,
+        helping you avoid courses that don't count
+        toward your degree.
+      </p>
+
+      <!-- Primary and secondary navigation buttons -->
+      <div class="actions">
+        <a href="/courses" class="btn btn-primary">
+          Explore courses
+          <span aria-hidden="true">→</span>
+        </a>
+
+        <a href="#features" class="btn btn-outline">
+          How it works
+        </a>
+      </div>
+
+    </div>
+    <!-- END LEFT SIDE -->
+
+
+    <!-- RIGHT SIDE: Degree Requirement Checker -->
+    <!-- Static demonstration of how degree verification may appear -->
+    <div class="degree-preview">
+
+      <!-- Preview heading and badge -->
+      <div class="degree-preview-header">
+        <div>
+          <h3>Degree Requirement Checker</h3>
+          <p>See if your courses count</p>
+        </div>
+
+        <span class="preview-badge">Preview</span>
+      </div>
+
+      <!-- Example student's academic program -->
+      <div class="program-preview">
+        <span class="preview-label">Your Program</span>
+        <strong>Computer Science — BCompSc</strong>
+      </div>
+
+      <!-- Course that counts -->
+      <!-- Example of a course satisfying a degree requirement -->
+      <div class="eligibility-card eligible">
+        <div class="eligibility-top">
+          <strong>COMP 200</strong>
+          <span class="eligibility-icon">✓</span>
+        </div>
+
+        <h4>Data Structures Fundamentals</h4>
+
+        <p class="eligibility-status">
+          ✓ Counts toward your degree
+        </p>
+
+        <p class="eligibility-explanation">
+          Satisfies a required Computer Science course.
+        </p>
+      </div>
+
+      <!-- Course warning -->
+      <!-- Example of a course not satisfying the configured requirements -->
+      <div class="eligibility-card not-eligible">
+        <div class="eligibility-top">
+          <strong>ENGL 150</strong>
+          <span class="eligibility-icon">!</span>
+        </div>
+
+        <h4>Writing for Technical Audiences</h4>
+
+        <p class="eligibility-status">
+          ! Requirement not satisfied
+        </p>
+
+        <p class="eligibility-explanation">
+          This course does not satisfy the currently
+          configured requirements for this example program.
+        </p>
+      </div>
+
+      <!-- Disclaimer: preview uses fictional program rules -->
+      <p class="degree-preview-note">
+        Illustrative results using fictional program rules.
+      </p>
+
+    </div>
+    <!-- END RIGHT SIDE -->
+
+  </div>
+  <!-- END HERO GRID -->
+</section>
+
+  <!-- Website features section -->
+  <section id="features" class="section">
+    <div class="container">
+
+      <!-- Features introduction -->
+      <div class="section-head">
+
+        <p class="eyebrow">
+          Built for better decisions
+        </p>
+
+        <h2>
+          One place for your academic planning
+        </h2>
+
+        <p>
+          Check your degree requirements, build conflict-free schedules,
+          and compare course options to make smarter academic decisions—all in one place.
+        </p>
+
+      </div>
+
+      <!-- Three main planned features of the Degree Planner -->
+      <div class="feature-grid">
+
+        <!-- Feature 1: Schedule Builder -->
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            ▦
+          </span>
+
+          <h3>Schedule Builder</h3>
+
+          <p>
+            Arrange courses in a visual weekly calendar
+            and identify timetable conflicts.
+
+          </p>
+        </article>
+
+        <!-- Feature 2: Degree requirement verification -->
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            ✓
+          </span>
+
+          <h3>Degree Requirement Verification</h3>
+
+          <p>
+            See whether your selected courses fulfill your degree requirements,
+            with clear explanations that help you avoid wasted credits.
+
+          </p>
+        </article>
+
+        <!-- Feature 3: Compare alternative academic plans -->
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">
+            ⇄
+          </span>
+
+          <h3>Compare plans</h3>
+
+          <p>
+            Compare alternative plans to understand
+            their impact on degree requirements.
+
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Final call-to-action section -->
+  <section class="dark-band">
+    <div class="container inner">
+
+      <div>
+        <h2>
+          Get familiar with the course explorer.
+        </h2>
+
+        <p>
+          Search, filter, and inspect the catalogue.
+        </p>
+      </div>
+
+      <!-- Link to Course Explorer -->
+      <a href="/courses" class="btn">
+        Browse courses →
+      </a>
+
+    </div>
+
+
+  </section>
+
+</main>
+
+<!-- Website footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+
+    <!-- Website copyright and attribution -->
+    <span>
+      © 2026 Gina Cody Degree Planner ·
+      Student-built
+    </span>
+
+    <!-- Clarifies the site is not officially affiliated with Concordia -->
+    <span>
+
+      Not affiliated with Concordia University
+    </span>
+
+  </div>
+</footer>
+
+<!-- Updates the login link based on the current user's session -->
+<script src="/js/navbar.js" defer></script>
+</body>
+</html>

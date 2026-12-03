@@ -1,0 +1,23 @@
+{
+  "name": "gina-cody-degree-planner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SOEN 287 Phase 1: public website, demo course explorer and JSON-backed API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.2",
+    "express-session": "^1.19.0",
+    "html-to-text": "^10.0.1",
+    "session-file-store": "^1.5.0"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "source": "Concordia University Open Data",
+  "retrievedAt": "2026-11-24T17:46:15.557Z",
+  "subject": "COMP",
+  "courseCount": 50,
+  "courses": [
+    {
+      "code": "COMP 201",
+      "title": "Introduction to Computing",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "201"
+    },
+    {
+      "code": "COMP 218",
+      "title": "Fundamentals of Programming",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "218"
+    },
+    {
+      "code": "COMP 228",
+      "title": "System Hardware",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "228"
+    },
+    {
+      "code": "COMP 232",
+      "title": "Mathematics for Computer Science",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "232"
+    },
+    {
+      "code": "COMP 233",
+      "title": "Probability and Statistics for Computer Science",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "233"
+    },
+    {
+      "code": "COMP 248",
+      "title": "Object-Oriented Programming I",
+      "credits": 3.5,
+      "subject": "COMP",
+      "catalog": "248"
+    },
+    {
+      "code": "COMP 249",
+      "title": "Object-Oriented Programming II",
+      "credits": 3.5,
+      "subject": "COMP",
+      "catalog": "249"
+    },
+    {
+      "code": "COMP 326",
+      "title": "Computer Architecture",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "326"
+    },
+    {
+      "code": "COMP 335",
+      "title": "Introduction to Theoretical Computer Science",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "335"
+    },
+    {
+      "code": "COMP 339",
+      "title": "COMBINATORICS",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "339"
+    },
+    {
+      "code": "COMP 345",
+      "title": "ADVANCED PROGRAM DESIGN, C++",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "345"
+    },
+    {
+      "code": "COMP 346",
+      "title": "Operating Systems",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "346"
+    },
+    {
+      "code": "COMP 348",
+      "title": "Principles of Programming Languages",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "348"
+    },
+    {
+      "code": "COMP 352",
+      "title": "Data Structures and Algorithms",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "352"
+    },
+    {
+      "code": "COMP 353",
+      "title": "Databases",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "353"
+    },
+    {
+      "code": "COMP 354",
+      "title": "Introduction to Software Engineering",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "354"
+    },
+    {
+      "code": "COMP 361",
+      "title": "Elementary Numerical Methods",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "361"
+    },
+    {
+      "code": "COMP 367",
+      "title": "Techniques in Symbolic Computation",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "367"
+    },
+    {
+      "code": "COMP 371",
+      "title": "Computer Graphics",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "371"
+    },
+    {
+      "code": "COMP 376",
+      "title": "Introduction to Game Development",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "376"
+    },
+    {
+      "code": "COMP 426",
+      "title": "Multicore Programming",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "426"
+    },
+    {
+      "code": "COMP 427",
+      "title": "ADV TOPICS MICROPROC SYSTEMS",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "427"
+    },
+    {
+      "code": "COMP 428",
+      "title": "Parallel Programming",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "428"
+    },
+    {
+      "code": "COMP 433",
+      "title": "INTRODUCTION TO DEEP LEARNING",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "433"
+    },
+    {
+      "code": "COMP 442",
+      "title": "Compiler Design",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "442"
+    },
+    {
+      "code": "COMP 444",
+      "title": "System Software Design",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "444"
+    },
+    {
+      "code": "COMP 445",
+      "title": "Data Communication and Computer Networks",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "445"
+    },
+    {
+      "code": "COMP 451",
+      "title": "DATABASE DESIGN",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "451"
+    },
+    {
+      "code": "COMP 465",
+      "title": "Design and Analysis of Algorithms",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "465"
+    },
+    {
+      "code": "COMP 472",
+      "title": "Artificial Intelligence",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "472"
+    },
+    {
+      "code": "COMP 473",
+      "title": "Pattern Recognition",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "473"
+    },
+    {
+      "code": "COMP 474",
+      "title": "Intelligent Systems",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "474"
+    },
+    {
+      "code": "COMP 476",
+      "title": "Advanced Game Development",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "476"
+    },
+    {
+      "code": "COMP 477",
+      "title": "Animation for Computer Games",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "477"
+    },
+    {
+      "code": "COMP 478",
+      "title": "Image Processing",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "478"
+    },
+    {
+      "code": "COMP 479",
+      "title": "Information Retrieval and Web Search",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "479"
+    },
+    {
+      "code": "COMP 490",
+      "title": "Computer Science Project I",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "490"
+    },
+    {
+      "code": "COMP 492",
+      "title": "Computer Science Project II",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "492"
+    },
+    {
+      "code": "COMP 495",
+      "title": "Honours Seminar",
+      "credits": 1,
+      "subject": "COMP",
+      "catalog": "495"
+    },
+    {
+      "code": "COMP 108",
+      "title": "Computer Science Industrial Experience Reflective Learning I",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "108"
+    },
+    {
+      "code": "COMP 208",
+      "title": "Computer Science Industrial Experience Reflective Learning II",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "208"
+    },
+    {
+      "code": "COMP 475",
+      "title": "Immersive Technologies",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "475"
+    },
+    {
+      "code": "COMP 498",
+      "title": "TOPICS IN COMPUTER SCIENCE",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "498"
+    },
+    {
+      "code": "COMP 499",
+      "title": "TOPICS IN COMPUTER SCIENCE",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "499"
+    },
+    {
+      "code": "COMP 425",
+      "title": "COMPUTER VISION",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "425"
+    },
+    {
+      "code": "COMP 333",
+      "title": "Data Analytics",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "333"
+    },
+    {
+      "code": "COMP 432",
+      "title": "Machine Learning",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "432"
+    },
+    {
+      "code": "COMP 493",
+      "title": "Computational Biology Team Project",
+      "credits": 6,
+      "subject": "COMP",
+      "catalog": "493"
+    },
+    {
+      "code": "COMP 438",
+      "title": "GEOMETRIC MODLEING AND PROCESSING",
+      "credits": 4,
+      "subject": "COMP",
+      "catalog": "438"
+    },
+    {
+      "code": "COMP 416",
+      "title": "Data Engineering for Chemical Engineers",
+      "credits": 3,
+      "subject": "COMP",
+      "catalog": "416"
+    }
+  ]
+}

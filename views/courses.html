@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Basic page configuration -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Description of the Course Explorer page -->
+  <meta
+    name="description"
+    content="Explore imported Concordia Computer Science courses."
+  >
+
+  <!-- Page title and main stylesheet -->
+  <title>Course Explorer | Gina Cody Degree Planner</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Loads course filtering and account navigation functionality -->
+  <script src="/js/courses.js" defer></script>
+  <script src="/js/navbar.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Allows keyboard users to skip directly to the main content -->
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <!-- Main website navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- Website logo linking to the homepage -->
+      <a href="/" class="logo" aria-label="Degree Planner home">
+      <span class="logo-mark">
+    <img src="/images/logo-icon.png"
+        alt="Gina Cody Degree Planner logo">
+</span>
+
+        <span>
+          Gina Cody
+          <span style="color: #912338;">Degree Planner</span>
+        </span>
+      </a>
+
+      <!-- Links to the main website pages -->
+      <nav class="nav" aria-label="Main navigation">
+
+        <!-- Homepage link -->
+        <a href="/">Home</a>
+
+        <!-- Highlights Courses as the current page -->
+        <a href="/courses" aria-current="page">
+          Courses
+        </a>
+
+        <!-- Opens the Schedule Builder -->
+        <a href="/schedule">Schedule Builder</a>
+
+        <!-- navbar.js updates this link with the user's name after login -->
+        <a
+          href="/login"
+          class="login-btn"
+          id="accountLink"
+        >Log in</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Main Course Explorer content -->
+  <main id="main">
+
+    <!-- Page heading and introduction -->
+    <section class="page-top">
+      <div class="container">
+        <p class="eyebrow">Course Explorer</p>
+
+        <h1>Find your next course.</h1>
+
+        <p>
+          Search the imported Concordia Computer Science
+          course catalogue.
+        </p>
+      </div>
+    </section>
+
+    <!-- Course search and filtering section -->
+    <section class="container">
+
+      <!-- Reminder to verify course information with Concordia -->
+      <div class="banner" role="note">
+        <strong>Important:</strong>
+        Verify course information and requirements
+        against Concordia's official calendar.
+      </div>
+
+      <!-- Search and category filters -->
+      <div class="filters">
+
+        <!-- Search courses by course code or title -->
+        <div class="field">
+          <label for="search">Search courses</label>
+
+          <input
+            id="search"
+            type="search"
+            maxlength="100"
+            placeholder="Try COMP 248 or Programming"
+            autocomplete="off"
+          >
+        </div>
+
+        <!-- Filter courses by their category -->
+        <div class="field" style="flex: 0 1 240px;">
+          <label for="category">Category</label>
+
+          <select id="category">
+            <option value="all">All categories</option>
+            <option value="Computer Science">
+              Computer Science
+            </option>
+          </select>
+        </div>
+
+      </div>
+
+      <!-- Displays the number of matching courses -->
+      <!-- Updated dynamically by courses.js -->
+      <div class="results-meta">
+        <span id="result-count" aria-live="polite">
+          Loading courses...
+        </span>
+      </div>
+
+      <!-- Course cards are generated here by courses.js -->
+      <div
+        class="course-grid"
+        id="course-list"
+        aria-live="polite"
+      >
+        <!-- Initial message displayed while courses load -->
+        <p class="loading">Loading course catalogue...</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Website footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <!-- Website copyright and attribution -->
+      <span>
+        © 2026 Gina Cody Degree Planner · Student-built
+      </span>
+
+      <!-- Clarifies the project is not affiliated with Concordia -->
+      <span>Not affiliated with Concordia University</span>
+    </div>
+  </footer>
+
+</body>
+</html>
